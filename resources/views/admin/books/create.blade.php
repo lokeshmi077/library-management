@@ -24,7 +24,6 @@
                        placeholder="Enter author name" required>
             </div>
 
-            {{-- ✅ CATEGORY DROPDOWN YAHAN ADD HOGA --}}
             <div class="mb-3">
                 <label class="form-label">Category</label>
                 <select name="category_id" class="form-control" required>

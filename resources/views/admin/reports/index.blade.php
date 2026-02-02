@@ -6,7 +6,6 @@
 
 <div class="row">
 
-    <!-- Top Books -->
     <div class="col-md-6 mb-4">
         <div class="card shadow-sm h-100">
             <div class="card-header bg-primary text-white">
@@ -46,7 +45,6 @@
         </div>
     </div>
 
-    <!-- Top Readers -->
     <div class="col-md-6 mb-4">
         <div class="card shadow-sm h-100">
             <div class="card-header bg-dark text-white">

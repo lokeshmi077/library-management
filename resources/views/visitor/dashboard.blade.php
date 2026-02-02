@@ -6,7 +6,6 @@
 
 <div class="container py-4">
 
-    {{-- Header --}}
     <div class="d-flex justify-content-between align-items-center mb-4">
         <div>
             <h4 class="mb-1">Welcome back, {{ auth()->user()->name }} 👋</h4>
@@ -18,10 +17,8 @@
         </a>
     </div>
 
-    {{-- Cards --}}
     <div class="row g-4">
 
-        {{-- Browse Books --}}
         <div class="col-md-6">
             <div class="card border-0 shadow-sm h-100">
                 <div class="card-body">
@@ -36,7 +33,6 @@
             </div>
         </div>
 
-        {{-- Overdue Books --}}
         <div class="col-md-6">
             <div class="card border-0 shadow-sm h-100">
                 <div class="card-body">
